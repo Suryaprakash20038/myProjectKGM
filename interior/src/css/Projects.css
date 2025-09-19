@@ -1,0 +1,36 @@
+.banner-area {
+  background: url('../img/banner-bg.jpg') center;
+  background-size: cover;
+  position: relative;
+  padding: 120px 0;
+  z-index: 1;
+}
+
+.overlay-bg {
+  background: rgba(0, 0, 0, 0.5);
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.text-white {
+  color: #fff;
+}
+
+.link-nav {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.link-nav a {
+  color: #fff;
+  text-decoration: underline;
+  margin: 0 5px;
+}
+
+.link-nav .lnr {
+  margin: 0 5px;
+}

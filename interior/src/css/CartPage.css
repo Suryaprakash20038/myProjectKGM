@@ -1,0 +1,124 @@
+/* Cart Page - Card Style */
+.cart-container {
+  padding: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  font-family: "Poppins", sans-serif;
+}
+
+.cart-title {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.cart-empty {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #777;
+  text-align: center;
+}
+
+/* Cart Item as Card */
+.cart-card {
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid #eaeaea;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  transition: all 0.3s ease-in-out;
+}
+
+.cart-card:hover {
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+  transform: translateY(-3px);
+}
+
+.cart-card img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.cart-details {
+  flex: 1;
+}
+
+.cart-details .title {
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.cart-details .qty {
+  font-size: 14px;
+  color: #666;
+}
+
+.cart-price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #2c7a7b;
+}
+
+.cart-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.btn {
+  padding: 7px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.btn-primary {
+  background: #2c7a7b;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #256a6c;
+}
+
+.btn-danger {
+  background: #e63946;
+  color: #fff;
+}
+
+.btn-danger:hover {
+  background: #c92f3b;
+}
+
+/* Cart Summary */
+.cart-summary {
+  margin-top: 25px;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #eaeaea;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cart-summary .subtotal {
+  font-size: 15px;
+  color: #666;
+}
+
+.cart-summary .total {
+  font-size: 22px;
+  font-weight: 600;
+  color: #222;
+}

@@ -1,0 +1,127 @@
+.admin-designs-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.admin-designs-form,
+.admin-designs-table {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.admin-designs-form h2,
+.admin-designs-table h2 {
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.admin-designs-input {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-designs-input label {
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: #555;
+}
+
+.admin-designs-input input,
+.admin-designs-input textarea,
+.admin-designs-input select {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.admin-designs-input textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.admin-designs-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-save {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.btn-save:hover {
+  background: #1d4ed8;
+}
+
+.btn-cancel {
+  background: #9ca3af;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.btn-cancel:hover {
+  background: #6b7280;
+}
+
+.admin-designs-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-designs-table th,
+.admin-designs-table td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+.admin-designs-table th {
+  background: #f9fafb;
+  font-weight: 600;
+  color: #374151;
+}
+
+.btn-edit {
+  background: #facc15;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+.btn-edit:hover {
+  background: #eab308;
+}
+
+.btn-delete {
+  background: #ef4444;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+}
+
+.btn-delete:hover {
+  background: #dc2626;
+}

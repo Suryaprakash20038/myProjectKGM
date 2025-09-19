@@ -1,0 +1,199 @@
+.banner-area {
+  height: 100vh;
+  background: linear-gradient(to right, rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url('/img/banner-bg.jpg') center/cover no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+      height: 430px;
+}
+
+.overlay-bg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(34, 34, 34, 0.5);
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.banner-area .container {
+  z-index: 2;
+  position: relative;
+}
+
+.gallery-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.6); /* dark transparent overlay */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: 0.3s ease;
+  padding: 20px;
+  text-align: center;
+}
+
+.position-relative:hover .gallery-overlay {
+  opacity: 1;
+}
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-right: -15px;
+    margin-left: -15px;
+}
+
+.gallery-overlay h5 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.gallery-overlay .btn {
+  font-size: 14px;
+  padding: 8px 16px;
+}
+.position-relative {
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+/* Optional: smooth image hover zoom effect */
+.position-relative img {
+  transition: transform 0.5s ease;
+}
+
+.position-relative:hover img {
+  transform: scale(1.05);
+}
+.gallery-overlayed{
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.6); /* dark transparent overlay */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: 0.3s ease;
+  padding: 20px;
+  text-align: center;
+}
+.position-relative:hover .gallery-overlayed {
+  opacity: 1;
+}
+.img-fluid{
+  
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0; /* 👈 remove spacing */
+}
+
+.img-fluid {
+  flex: 1 0 50%;
+ 
+  display: block;
+}
+
+.features-section {
+  background-color: #c7a954;
+  padding: 80px 0;
+  color: #333;
+}
+
+.features-section h2 {
+  font-weight: bold;
+    color: black;
+}
+
+.features-section p {
+     color: black;
+  font-size: 1rem;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.feature-card {
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.03);
+  transition: transform 0.2s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+.feature-icon {
+  font-size: 32px;
+  margin-bottom: 15px;
+  color: #000;
+}
+
+.feature-card h5 {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.feature-card p {
+  color: #666;
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columns */
+  gap: 30px;
+}
+
+@media (max-width: 768px) {
+  .features-grid {
+    grid-template-columns: repeat(1, 1fr); /* Stack on mobile */
+  }
+}
+.feature-card:hover {
+  background-color: #000;        /* black background */
+  color: #c7a954;                /* gold text */
+  transform: translateY(-5px);
+}
+
+.feature-card:hover h5 {
+  color: #c7a954; /* gold title */
+}
+
+.feature-card:hover p {
+  color: #ddd; /* slightly dimmed for contrast */
+}
+
+.feature-card:hover .feature-icon {
+  color: #c7a954; /* gold icon */
+}
+.col-lg-4.text-center {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.03);
+    transition: transform 0.2s;
+}
+.col-lg-4.text-center :hover{
+    background-color: #000;        /* black background */
+  color: #c7a954;                /* gold text */
+  transform: translateY(-5px);
+  border-radius: 15px;
+}

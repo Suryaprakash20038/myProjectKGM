@@ -1,0 +1,122 @@
+/* ============================
+   Header Background & Layout
+=============================== */
+.header-bg {
+  background-color: rgba(0, 0, 0, 0.75); /* Semi-transparent black */
+   position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 999;
+}
+
+.header-top {
+  font-size: 14px;
+  background-color: transparent;
+}
+
+.header-top-left a {
+  margin-right: 15px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.header-top-left a:hover,
+.header-top-right a:hover {
+  color: #ff7a57;
+}
+
+.header-top-right ul {
+  padding: 0;
+  margin: 0;
+}
+
+.header-top-right ul li {
+  display: inline-block;
+  margin-left: 10px;
+}
+
+.header-top-right ul li a {
+  color: #fff;
+  font-size: 14px;
+}
+
+/* ============================
+   Main Menu
+=============================== */
+.main-menu {
+  background-color: transparent;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#logo img {
+  max-height: 40px;
+}
+
+#nav-menu-container {
+  flex-grow: 1;
+}
+
+.nav > li {
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+/* Nav Links */
+.nav-link {
+  color: #fff !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-item.dropdown:hover > .nav-link {
+  color: #ff7a57 !important;
+}
+
+/* ============================
+   Dropdown Menu
+=============================== */
+/* Optional: Align dropdown properly in dark navbar */
+.dropdown-menu {
+  background-color: #333;
+  border: none;
+}
+
+.dropdown-menu .dropdown-item {
+  color: #fff;
+}
+
+.dropdown-menu .dropdown-item:hover {
+  background-color: #444;
+  color: #fff;
+}
+@media (max-width: 991px) {
+  #nav-menu-container {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .nav.flex-column {
+    gap: 10px;
+  }
+
+  .nav-link {
+    padding: 10px;
+  }
+}
+.dropdown-submenu {
+  position: relative;
+}
+
+.dropdown-submenu > .dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -1px;
+  display: none;
+}
+
+.dropdown-submenu:hover > .dropdown-menu {
+  display: block;
+}
+

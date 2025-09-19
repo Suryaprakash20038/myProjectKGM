@@ -1,0 +1,49 @@
+/* SECTION STYLING */
+.brands-area {
+  background-color: #f9f9f9;
+  padding: 60px 0;
+}
+
+.brand-wrap {
+  width: 100%;
+}
+
+/* FIXED BRAND LAYOUT */
+.brand-fixed {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  overflow-x: hidden;
+  padding: 0 10px;
+}
+
+/* SINGLE BRAND IMAGE STYLE */
+.single-brand img {
+  max-width: 120px;
+  width: 100%;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+  filter: grayscale(100%);
+  transition: all 0.3s ease-in-out;
+}
+
+/* HOVER EFFECT */
+.single-brand:hover img {
+  filter: grayscale(0%);
+  transform: scale(1.1);
+}
+
+/* RESPONSIVE IMAGE SIZE ON SMALL SCREENS */
+@media (max-width: 768px) {
+  .single-brand img {
+    max-width: 80px;
+  }
+
+  .brand-fixed {
+    justify-content: center;
+    gap: 15px;
+  }
+}

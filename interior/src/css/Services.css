@@ -1,0 +1,118 @@
+/* Banner styles */
+.banner-area {
+  position: relative;
+  background: url('/img/banner-bg.jpg') center center/cover no-repeat;
+  height: 430px;
+  display: flex;
+  align-items: flex-end;
+  padding-bottom: 60px;
+}
+
+.banner-area .overlay-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.about-content {
+  position: relative;
+  z-index: 2;
+}
+
+.about-content h1 {
+  color: white;
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.link-nav a {
+  color: #f4c613;
+  text-decoration: none;
+}
+
+.link-nav a:hover {
+  text-decoration: underline;
+}
+
+/* Service section styles */
+.section-gap {
+  padding: 80px 0;
+}
+
+.header-text h1 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.single-service {
+  background: #f9f9f9;
+  padding: 25px;
+  margin-bottom: 30px;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.single-service:hover {
+  background: #fff;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.single-service h4 {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.single-service p {
+  color: #777;
+  font-size: 15px;
+  line-height: 1.8;
+}
+/* Banner area */
+.banner-area {
+  position: relative;
+  background: url('/img/banner-bg.jpg') center center/cover no-repeat;
+  height: 450px;
+  display: flex;
+  align-items: flex-end;
+  padding-bottom: 60px;
+  margin-bottom: 50px;
+}
+
+.banner-area .overlay-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+.about-content {
+  position: relative;
+  z-index: 2;
+}
+
+.text-white {
+  color: #fff;
+}
+
+/* Services */
+.service-area {
+  padding: 80px 0;
+}
+
+.single-service {
+  background: #f9f9f9;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+}
+
+
